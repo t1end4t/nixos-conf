@@ -1,6 +1,8 @@
-{pkgs, ...}: let
+{ pkgs, ... }:
+let
   ROOT = toString ./.;
-in {
+in
+{
   imports = [
     ./betterfox.nix
   ];
@@ -23,7 +25,7 @@ in {
     package = (
       pkgs.wrapFirefox (pkgs.firefox-unwrapped.override {
         pipewireSupport = true;
-      }) {}
+      }) { }
     );
 
     profiles = {
@@ -72,7 +74,7 @@ in {
       ExtensionSettings = import ./extensions.nix;
 
       # source: https://github.com/mozilla/policy-templates/blob/master/docs/index.md#websitefilter
-      WebsiteFilter = import ./filter.nix;
+      # WebsiteFilter = import ./filter.nix;
     };
   };
 }
