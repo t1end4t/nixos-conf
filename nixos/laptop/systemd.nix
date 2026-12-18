@@ -6,8 +6,8 @@
     wantedBy = [ "timers.target" ];
     timerConfig = {
       # source: https://man.archlinux.org/man/systemd.time.7
-      # force turn off before 7PM until 6AM
-      OnCalendar = "*-*-* 19..23,00..06:*:00";
+      # force turn off before 5PM until 4AM
+      OnCalendar = "*-*-* 17..23,00..04:*:00";
       Persistent = true;
       Unit = "shutdown-daily.service";
     };
