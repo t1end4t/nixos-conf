@@ -8,7 +8,6 @@
     #   node = "lts";
     #   "npm:@anthropic-ai/claude-code" = "latest";
     #   "npm:@openai/codex" = "latest";
-    #   "npm:9router" = "latest";
     # };
   };
 
