@@ -65,8 +65,8 @@ in
         # enable AI
         "browser.ml.enable" = true;
         "browser.ml.chat.enabled" = true;
-        "browser.ml.chat.shortcuts" = true;
-        "browser.ml.chat.shortcuts.custom" = true;
+        "browser.ml.chat.shortcuts" = false;
+        "browser.ml.chat.shortcuts.custom" = false;
         "browser.ml.chat.sidebar" = true;
       };
 
