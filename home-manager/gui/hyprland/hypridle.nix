@@ -23,15 +23,15 @@
         #   on-resume = "brightnessctl set 100%";
         # }
 
-        # --- lock after 2.5 min ---
+        # --- lock after 10 min ---
         {
-          timeout = 150;
+          timeout = 600;
           on-timeout = "hyprlock";
         }
 
-        # --- screen off after 3 min ---
+        # --- screen off after 12 min ---
         {
-          timeout = 180;
+          timeout = 720;
           on-timeout = "hyprctl dispatch 'hl.dsp.dpms({ action = \"off\" })'";
           on-resume = "hyprctl dispatch 'hl.dsp.dpms({ action = \"on\" })'";
         }
